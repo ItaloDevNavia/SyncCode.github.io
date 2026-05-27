@@ -1,0 +1,13 @@
+# Ignorar todo el contenido de la carpeta por defecto
+*
+
+# Excepciones: Permitir solo los archivos necesarios para la página web
+!.gitignore
+!index.html
+!style.css
+!script.js
+!desktop.png
+!inventory.png
+!landing.png
+!reservas.png
+!ventas.png
